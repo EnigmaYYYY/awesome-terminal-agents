@@ -45,6 +45,7 @@ Deployment-facing tools that package terminal-mediated agency as a developer or 
 | Gemini CLI | 2025 | deployment tool | [GitHub](https://github.com/google-gemini/gemini-cli) | Engineering-Practice-Tool |
 | ShellGPT | 2026 | boundary comparator | [GitHub](https://github.com/TheR1D/shell_gpt) | Engineering-Practice-Tool |
 | Atomic Agent: Local-First CLI and TUI Coding Agent | 2026 | deployment tool | [GitHub](https://github.com/AtomicBot-ai/atomic-agent) / [Docs](https://atomicagent.io/docs) / [Website](https://atomicagent.io) | Engineering-Practice-Tool |
+| ReMynd | Desktop app that gives your computer local photographic memory for you and your AI agents; works with Claude Code, Codex, or any MCP agent on the free plan. | Productivity | [remyndai.com](https://remyndai.com) | Freemium |
 
 ## Core Terminal-Agent Systems
 
